@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- TODO: 프로젝트 배너 이미지 추가 (Figma나 Canva로 제작 권장, 1280x640px) -->
-<!-- <img src="./docs/images/banner.png" alt="WeLive Banner" width="100%" /> -->
+<img width="100%" alt="banner" src="https://github.com/user-attachments/assets/743b2865-8a78-4f86-958d-a30dad4fca89" />
+
 
 # WeLive - 아파트 통합 관리 플랫폼
 
