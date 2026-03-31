@@ -14,7 +14,7 @@
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![Next.js](https://img.shields.io/badge/Next.js-15.3-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
 
-[배포 URL](https://your-deploy-url.com) | [API 문서 (Swagger)](https://nb-project-welive-be.vercel.app/api#/) | [Notion](https://www.notion.so/5-3141acdd347a8135b9d8e1abecbfdc33?source=copy_link)
+[배포 URL](https://welive.pro/) | [API 문서 (Swagger)](https://nb-project-welive-be.vercel.app/api#/) | [Notion](https://www.notion.so/5-3141acdd347a8135b9d8e1abecbfdc33?source=copy_link)
 
 </div>
 
